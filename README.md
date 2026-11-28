@@ -224,6 +224,7 @@ This is a curated directory of the best resources for every stage of your DSA jo
 - [InterviewBit](https://www.interviewbit.com/)
 - [AlgoExpert](https://www.algoexpert.io/)
 - [CodeSignal](https://codesignal.com/)
+- [Firecode](https://firecode.io/)
 - [Pramp](https://www.pramp.com/) *(Mock interviews)*
 - [interviewing.io](https://interviewing.io/) *(Anonymous mock interviews)*
 
